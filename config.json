@@ -1,8 +1,8 @@
 {
   "assets": {
     "QQQ": {
-      "enabled": false,
-      "r_factor": 2.0,
+      "enabled": true,
+      "r_factor": 2.25,
       "risk_per_trade_pct": 2.0
     },
     "SPY": {
